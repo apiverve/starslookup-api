@@ -11,7 +11,7 @@ namespace APIVerve.API.StarsLookup
     public class StarsLookupQueryOptions
     {
         /// <summary>
-        /// The name of the star for which you want to get the data (e.g., Sirius)
+        /// The name of the star (e.g., Sirius). IAU proper names (Rigil Kentaurus), Bayer designations (Alpha Orionis or alf Ori), Flamsteed numbers (58 Ori), HD and HIP numbers (HD 48915) and common names (Sun, North Star) are also accepted
         /// </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
