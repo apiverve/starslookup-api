@@ -25,16 +25,26 @@ declare module '@apiverve/starslookup' {
 
 
   interface StarsLookupData {
-      starName: null | string;
-      mass:     number | null;
-      diameter: number | null;
-      galX:     number | null;
-      galY:     number | null;
-      galZ:     number | null;
-      dist:     number | null;
-      starType: null | string;
-      temp:     number | null;
-      color:    null | string;
+      starName:      null | string;
+      mass:          number | null;
+      diameter:      number | null;
+      galX:          number | null;
+      galY:          number | null;
+      galZ:          number | null;
+      dist:          number | null;
+      starType:      null | string;
+      temp:          number | null;
+      color:         null | string;
+      mag:           number | null;
+      absMag:        number | null;
+      ra:            number | null;
+      dec:           number | null;
+      constellation: null | string;
+      hip:           number | null;
+      hd:            number | null;
+      bayer:         null | string;
+      flamsteed:     null | string;
+      properName:    null | string;
   }
 
   export default class starslookupWrapper {
