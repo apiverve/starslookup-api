@@ -66,6 +66,16 @@ class StarslookupData {
   String? starType;
   num? temp;
   String? color;
+  num? mag;
+  num? absMag;
+  num? ra;
+  num? dec;
+  String? constellation;
+  num? hip;
+  num? hd;
+  String? bayer;
+  String? flamsteed;
+  String? properName;
 
   StarslookupData({
     this.starName,
@@ -78,6 +88,16 @@ class StarslookupData {
     this.starType,
     this.temp,
     this.color,
+    this.mag,
+    this.absMag,
+    this.ra,
+    this.dec,
+    this.constellation,
+    this.hip,
+    this.hd,
+    this.bayer,
+    this.flamsteed,
+    this.properName,
   });
 
   factory StarslookupData.fromJson(Map<String, dynamic> json) => StarslookupData(
@@ -91,6 +111,16 @@ class StarslookupData {
       starType: json['starType'],
       temp: json['temp'],
       color: json['color'],
+      mag: json['mag'],
+      absMag: json['absMag'],
+      ra: json['ra'],
+      dec: json['dec'],
+      constellation: json['constellation'],
+      hip: json['hip'],
+      hd: json['hd'],
+      bayer: json['bayer'],
+      flamsteed: json['flamsteed'],
+      properName: json['properName'],
     );
 }
 

@@ -1,6 +1,6 @@
 name: apiverve_starslookup
 description: "Stars Lookup retrieves physical and positional stellar data by star name or astronomical classification. Query individual stars or filter by spectral class to obtain mass in kilograms, distance in light-years, and stellar type."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/starslookup?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/starslookup-api/tree/main/dart
 
