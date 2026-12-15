@@ -61,6 +61,36 @@ namespace APIVerve.API.StarsLookup
 
         [JsonProperty("color")]
         public string Color { get; set; }
+
+        [JsonProperty("mag")]
+        public double? Mag { get; set; }
+
+        [JsonProperty("absMag")]
+        public double? AbsMag { get; set; }
+
+        [JsonProperty("ra")]
+        public double? Ra { get; set; }
+
+        [JsonProperty("dec")]
+        public double? Dec { get; set; }
+
+        [JsonProperty("constellation")]
+        public string Constellation { get; set; }
+
+        [JsonProperty("hip")]
+        public long? Hip { get; set; }
+
+        [JsonProperty("hd")]
+        public long? Hd { get; set; }
+
+        [JsonProperty("bayer")]
+        public string Bayer { get; set; }
+
+        [JsonProperty("flamsteed")]
+        public string Flamsteed { get; set; }
+
+        [JsonProperty("properName")]
+        public string ProperName { get; set; }
     }
 
     public partial class Premium
