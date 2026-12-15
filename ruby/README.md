@@ -74,15 +74,25 @@ client = APIVerve::Starslookup::Client.new(
   "error": null,
   "data": {
     "starName": "Sirius",
-    "mass": 4.674385e+30,
-    "diameter": 2825760,
+    "mass": 4.10331e+30,
+    "diameter": 2389478,
     "galX": -5.895,
     "galY": -6.152,
     "galZ": -1.167,
     "dist": 8.6,
     "starType": "A1(V)",
-    "temp": 9500,
-    "color": "0xbaccff"
+    "temp": 10014,
+    "color": "0xbaccff",
+    "mag": -1.44,
+    "absMag": 1.45,
+    "ra": 6.752481,
+    "dec": -16.716116,
+    "constellation": "CMa",
+    "hip": 32349,
+    "hd": 48915,
+    "bayer": "Alpha Canis Majoris",
+    "flamsteed": "9 Canis Majoris",
+    "properName": "Sirius"
   }
 }
 ```

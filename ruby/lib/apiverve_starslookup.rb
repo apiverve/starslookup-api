@@ -4,6 +4,6 @@ require_relative "apiverve_starslookup/client"
 
 module APIVerve
   module Starslookup
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
